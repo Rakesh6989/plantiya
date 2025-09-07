@@ -8,7 +8,7 @@ function App() {
   return (
     <>
       <Navbar />
-      <div className="flex container mx-auto">
+      <div className="flex flex-col lg:flex-row container mx-auto">
         <Sidebar />
         <div className="flex-1 mt-[4.5rem]">
           <Routes>

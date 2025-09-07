@@ -1,5 +1,19 @@
+import { useEffect, useRef } from "react";
+import { gsap } from "gsap";
 import StarBorderIcon from "@mui/icons-material/StarBorder";
+
 const ProductCard = ({ product }) => {
+  const cardRef = useRef(null);
+
+  useEffect(() => {
+    gsap.from(cardRef.current, {
+      opacity: 0,
+      y: 50,
+      duration: 0.6,
+      ease: "power3.out",
+    });
+  }, []);
+
   const StarRating = ({ rating }) => {
     const stars = [];
     const fullStars = Math.floor(rating);
@@ -30,8 +44,31 @@ const ProductCard = ({ product }) => {
     return <div className="flex gap-1">{stars}</div>;
   };
 
+  const handleMouseEnter = () => {
+    gsap.to(cardRef.current, {
+      scale: 1.01,
+      boxShadow: "0px 10px 20px rgba(0,0,0,0.3)",
+      duration: 0.3,
+      ease: "power3.out",
+    });
+  };
+
+  const handleMouseLeave = () => {
+    gsap.to(cardRef.current, {
+      scale: 1,
+      boxShadow: "0px 0px 0px rgba(0,0,0,0)",
+      duration: 0.3,
+      ease: "power3.out",
+    });
+  };
+
   return (
-    <div className="universal-bg border  border-[#2E3A2E]  rounded-lg p-6 max-w-sm mb-4 w-full mx-auto hover:border-gray-600 transition-colors">
+    <div
+      ref={cardRef}
+      onMouseEnter={handleMouseEnter}
+      onMouseLeave={handleMouseLeave}
+      className="universal-bg border cursor-pointer border-[#2E3A2E] rounded-lg p-6 max-w-sm mb-4 w-full mx-auto transition-colors"
+    >
       <div className="relative mb-6">
         <div className="bg-[#f5f7ee9c] rounded-lg p-8 flex items-center justify-center h-48">
           <img
@@ -48,24 +85,25 @@ const ProductCard = ({ product }) => {
 
       <h3 className="text-white text-xl font-bold mb-2">{product.name}</h3>
 
-      <p className="text-gray-400 text-sm mb-6">{product.category}</p>
+      <p className="text-black text-sm mb-6">{product.category}</p>
 
       <div className="mb-6">
         <div className="flex items-center gap-3">
-          <span className="text-white text-2xl font-bold">
+          <span className="text-white text-xl font-bold">
             ₹{product.price.toLocaleString()}
           </span>
           {product.old_price && (
-            <span className="text-gray-500 text-lg line-through">
+            <span className="text-gray-700 text-lg font-bold line-through">
               ₹{product.old_price.toLocaleString()}
             </span>
           )}
         </div>
       </div>
-      <button className="w-full bg-red-600 hover:bg-red-700 text-white font-bold py-3 px-4 rounded transition-colors">
+      <button className="w-full bg-[#e7be1b] hover:bg-[#EAB308] text-black font-bold py-3 px-4  cursor-pointer rounded transition-colors">
         Add to cart
       </button>
     </div>
   );
 };
+
 export default ProductCard;

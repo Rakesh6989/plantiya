@@ -13,7 +13,7 @@ const data = [
     },
     ratings: 4.5,
     images: [
-      "https://cdn.pixabay.com/photo/2018/12/31/03/48/marijuana-3904352_1280.png",
+      "https://cdn.pixabay.com/photo/2023/01/21/03/28/flowers-7732918_1280.png",
       "https://example.com/images/aloe-verjpga-side.",
       "https://example.com/images/aloe-vera-closeup.jpg",
     ],
@@ -46,7 +46,7 @@ const data = [
     },
     ratings: 4.7,
     images: [
-      "https://cdn.pixabay.com/photo/2014/08/15/22/36/roses-419079_1280.jpg",
+      "https://cdn.pixabay.com/photo/2023/02/16/10/35/tulips-7793498_1280.png",
       "https://example.com/images/rose-side.jpg",
       "https://example.com/images/rose-closeup.jpg",
     ],
@@ -78,7 +78,7 @@ const data = [
     },
     ratings: 4.7,
     images: [
-      "https://example.com/images/rose-main.jpg",
+      "https://cdn.pixabay.com/photo/2014/08/25/14/12/pansy-427139_1280.png",
       "https://example.com/images/rose-side.jpg",
       "https://example.com/images/rose-closeup.jpg",
     ],
@@ -110,7 +110,7 @@ const data = [
     },
     ratings: 4.7,
     images: [
-      "https://example.com/images/rose-main.jpg",
+      "https://cdn.pixabay.com/photo/2020/11/26/19/33/pansies-5780032_1280.png",
       "https://example.com/images/rose-side.jpg",
       "https://example.com/images/rose-closeup.jpg",
     ],
