@@ -1,0 +1,23 @@
+import Navbar from "./Components/Navbar";
+import "./App.css";
+import { Routes, Route } from "react-router-dom";
+import Homepage from "./Pages/Homepage";
+import Sidebar from "./Components/Sidebar";
+import Section from "./Pages/Section";
+function App() {
+  return (
+    <>
+      <Navbar />
+      <div className="flex container mx-auto">
+        <Sidebar />
+        <div className="flex-1 mt-[4.5rem]">
+          <Routes>
+            <Route path="/" element={<Homepage />} />
+            <Route path="/abc" element={<Section />} />
+          </Routes>
+        </div>
+      </div>
+    </>
+  );
+}
+export default App;
