@@ -10,12 +10,12 @@ function App() {
     <>
       <Navbar />
       <div className="flex flex-col lg:flex-row container mx-auto">
-        {/* <Sidebar /> */}
+        <Sidebar />
         <div className="flex-1 mt-[4.5rem]">
           <Routes>
             <Route path="/" element={<Login />} />
-            {/* <Route path="/home" element={<Homepage />} />
-            <Route path="/abc" element={<Section />} /> */}
+             <Route path="/home" element={<Homepage />} />
+            {/* <Route path="/abc" element={<Section />} /> */}
           </Routes>
         </div>
       </div>
