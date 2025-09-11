@@ -31,7 +31,9 @@ export default function Navbar() {
             />
             <SearchIcon className="cursor-pointer absolute right-8" />
           </div>
-
+          <Link to="/login">
+            <div className="hidden md:flex space-x-6 items-center">Login</div>
+          </Link>
           <div className="hidden md:flex space-x-6 items-center">
             <ShoppingCartIcon className="cursor-pointer hover:text-teal-500" />
           </div>

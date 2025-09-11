@@ -1,6 +1,6 @@
-import React, { useState } from "react";
+import { useState } from "react";
 
-function Login() {
+function SignUp() {
   const [formdata, setformdata] = useState({
     Name: "",
     email: "",
@@ -15,7 +15,6 @@ function Login() {
       [name]: value,
     }));
   };
-
   const handlesubmit = (e) => {
     e.preventDefault();
 
@@ -28,13 +27,16 @@ function Login() {
   };
 
   return (
-    <div className="min-h-screen flex items-center justify-center bg-gradient-to-br from-green-100 via-emerald-200 to-green-300 p-6">
-      <div className="bg-white w-full max-w-lg rounded-2xl shadow-2xl p-8">
-        <h2 className="text-3xl font-extrabold text-center text-emerald-700 mb-6">
+    <div
+      className="relative min-h-screen flex items-center justify-center p-6 
+                    bg-[url('https://cdn.pixabay.com/photo/2017/08/20/14/39/forest-2661959_1280.jpg')] 
+                    bg-cover bg-center bg-no-repeat"
+    >
+      <div className="bg-[#00897B] w-full max-w-3xl rounded-2xl shadow-2xl p-8">
+        <h2 className="text-3xl font-extrabold text-center text-[#E8F5E9] mb-6">
           Create Your Account
         </h2>
         <form onSubmit={handlesubmit} className="space-y-6">
-          {/* Name */}
           <div>
             <label className="block text-gray-700 font-semibold mb-2">
               Full Name
@@ -49,8 +51,6 @@ function Login() {
               required
             />
           </div>
-
-          {/* Email */}
           <div>
             <label className="block text-gray-700 font-semibold mb-2">
               Email Address
@@ -65,8 +65,6 @@ function Login() {
               required
             />
           </div>
-
-          {/* Password */}
           <div>
             <label className="block text-gray-700 font-semibold mb-2">
               Password
@@ -81,8 +79,6 @@ function Login() {
               required
             />
           </div>
-
-          {/* Confirm Password */}
           <div>
             <label className="block text-gray-700 font-semibold mb-2">
               Confirm Password
@@ -97,19 +93,18 @@ function Login() {
               required
             />
           </div>
-
-          {/* Submit Button */}
           <button
             type="submit"
             className="w-full bg-emerald-600 text-white py-3 rounded-lg font-bold hover:bg-emerald-700 transition duration-300 shadow-lg"
           >
             Sign Up
           </button>
-
-          {/* Login Link */}
           <p className="text-center text-gray-600 mt-4">
             Already have an account?{" "}
-            <a href="#" className="text-emerald-600 font-semibold hover:underline">
+            <a
+              href="#"
+              className="text-emerald-600 font-semibold hover:underline"
+            >
               Login here
             </a>
           </p>
@@ -119,4 +114,4 @@ function Login() {
   );
 }
 
-export default Login;
+export default SignUp;
