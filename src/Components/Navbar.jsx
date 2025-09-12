@@ -31,7 +31,7 @@ export default function Navbar() {
             />
             <SearchIcon className="cursor-pointer absolute right-8" />
           </div>
-          <Link to="/login">
+          <Link to="/sign-up">
             <div className="hidden md:flex space-x-6 items-center">Login</div>
           </Link>
           <div className="hidden md:flex space-x-6 items-center">

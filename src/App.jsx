@@ -5,12 +5,15 @@ import Layout from "./Layout";
 import Homepage from "./Pages/Homepage";
 import Sidebar from "./Components/Sidebar";
 import Section from "./Pages/Section";
-import Login from "./Pages/SignUp";
+import SignUp from "./Pages/SignUp";
+import Login from "./Pages/Login";
 function App() {
   return (
     <>
       <Routes>
-        <Route path="/login" element={<Login />} />
+        <Route path="/sign-up" element={<SignUp />} />
+        <Route path="/user-login" element={<Login />} />
+
         <Route element={<Layout />}>
           <Route path="/" element={<Homepage />} />
           <Route path="/abc" element={<Section />} />
